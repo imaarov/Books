@@ -11,12 +11,12 @@ The accumulation of words and books is not the same as the acquisition of knowle
 > - John Locke, *Of the Conduct of the Understanding* (1706)
 
 ## Currently Reading
-- Making Embedded Systems - Elecia White, 2nd edition
 
 ## Finished Reading
 - How Linux Works - Brian Ward
 - The C Programming Language - Brian Kernighan & Dennis Ritchie (until the appendix section)
 - Computer Systems- A Programmer's Perspective
+- Making Embedded Systems - Elecia White, 2nd edition
 
 ## Deferred
 - Fundamentals of Speech Recognition (lawrence rabiner, Biing-Hwang Juang)
