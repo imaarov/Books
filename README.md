@@ -11,6 +11,7 @@ The accumulation of words and books is not the same as the acquisition of knowle
 > - John Locke, *Of the Conduct of the Understanding* (1706)
 
 ## Currently Reading
+- Operating Systems: Three Easy Pieces
 
 ## Finished Reading
 - How Linux Works - Brian Ward
